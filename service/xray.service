@@ -1,5 +1,5 @@
 [Unit]
-Description=XRay Service
+Description=xray service
 After=network-online.target nss-lookup.target
 
 [Service]
@@ -10,7 +10,7 @@ NoNewPrivileges=true
 Environment=XRAY_LOCATION_ASSET=/usr/local/etc/xray
 ExecStart=/usr/local/bin/xray run -config /usr/local/etc/xray/config.json
 Restart=on-failure
-RestartSec=5s
+RestartSec=10s
 
 [Install]
 WantedBy=multi-user.target
